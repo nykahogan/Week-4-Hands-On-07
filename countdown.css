@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(12, 12, 12);
+    color: #f4a513;
+    margin: 1em auto;
+    width: 450px;
+    padding: 0 1em 0 2em;
+    border: 1px solid rgb(28, 177, 232);
+    border-radius: 1em;
+}
+h1 {
+    color: #e669b6;
+}
+div {
+    margin-bottom: 1em;
+}
+label {
+    display: inline-block;
+    width: 6em;
+}
+input {
+    height: 1.5em;
+    width: 20em;
+    border: 1px solid rgb(241, 222, 19);
+    border-radius: 0.25em;
+}
+button {
+    height: 2em;
+    width: 10em;
+    color: #ca1cfa;
+    background-color: rgb(147, 247, 162);
+    border: 1px solid rgb(185, 14, 247);
+    border-radius: 0.25em;
+}
+#message {
+    color: rgb(74, 153, 243);
+    font-weight: bold;
+    width: auto;
+}
